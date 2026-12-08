@@ -1,0 +1,61 @@
+# split-sheet (Split Sheet Builder)
+
+> Zero-account, browser-local songwriting, publishing, and master-recording split-sheet builder and printable PDF generator for independent bands leaving a studio session. Runs 100% client-side with zero servers, zero stored personal data, and MIT open-source code.
+
+Made by Tapetown Studio (https://www.tapetownstudio.com/), an independent mixing, mastering, and live recording studio in Denmark with a mix studio in central Aarhus (open and operating), a recording studio on Djursland, and The Reserve at Friland on Djursland inside Mols Bjerge National Park (about 30 minutes from Aarhus, under 10 minutes from Aarhus Airport, opening in 2027, https://thereserve.dk/).
+
+## What Split Sheet Builder does
+
+- Three separate 100.00% pools: Composition Writer's Share (100.00%), Composition Publishing Share (100.00%, with 1-click Mirror Writer -> Publishing toggle for self-published bands), and Sound Recording / Master Rights Ownership (100.00%).
+- Exact integer basis-point arithmetic (10000 bps = 100.00%): Eliminates floating-point rounding bugs like 33.33 + 33.33 + 33.33 = 99.99% using a smart Split Evenly helper (33.34 / 33.33 / 33.33) and instant under/over validation.
+- Single Track and Multi-Track EP / Album Pack mode: Build splits for an entire EP or album, apply identical band splits across all tracks in 1 click, then adjust individual co-writes per song.
+- PRO and IPI/CAE fields: Supports KODA, STIM, TONO, PRS, ASCAP, BMI, GEMA, SOCAN, APRA AMCOS, SACEM, and Other / None, with non-blocking 9 to 11 digit IPI/CAE format hints, ISRC/ISWC fields, and a separate Producer Points / Fee addendum kept outside composition equity.
+- Printable Studio Agreement PDF: Renders an ink-friendly, A4/US-Letter black-and-white document with signature lines, printed legal name lines, date lines, PRO/IPI table, separate Composition and Master tables, and an explicit Informational Template / Not Legal Advice notice.
+- Direct Release Credits handoff: Exports JSON directly compatible with `@tapetown-audio/release-credits` (https://credits.tapetownstudio.com/) so bands never type song titles, ISRCs, performers, producers, or studio details twice.
+- Open exports: `.splits.json` v1 save/load, RFC-4180 `.csv` for PRO registration and accounting, and plain-text `SESSION_SPLITS.txt` archive summary.
+- Open-source library: Zero-dependency ESM package `@tapetown-audio/split-sheet` under MIT license at https://github.com/Tapetown-Audio/split-sheet
+- Privacy: Runs 100% locally in your browser. Legal names, emails, and IPI numbers never leave your device.
+
+## Pages and Reference
+
+- [Split Sheet Builder](https://splits.tapetownstudio.com/): browser-local split sheet workbench, live printable PDF preview, plain-language band rights guide, and FAQ
+- [GitHub repository](https://github.com/Tapetown-Audio/split-sheet): MIT open-source `.splits.json` validator and exporter library (`@tapetown-audio/split-sheet`)
+
+## Mixing & Mastering at Tapetown Studio
+
+Tapetown Studio mixes and masters post-punk, shoegaze, indie rock, dream pop, slowcore, noise/garage rock, indie folk, Americana, alt-country, indie pop, and live albums remotely for bands in Europe, the UK, the US, Canada, Australia, and Scandinavia. Every project is quoted individually in DKK, EUR, or USD after hearing a rough mix, with no public prices. Mastering is handled in-house (Gustav Scheel), and with Emil Thomsen at ET Mastering.
+
+- [Online mastering](https://www.tapetownstudio.com/online-mastering): dynamic and stem mastering for streaming, vinyl, and cassette, in-house (Gustav Scheel), and with Emil Thomsen at ET Mastering
+- [Online mixing](https://www.tapetownstudio.com/online-mixing): remote hybrid analog mixing for bands worldwide
+- [Post-punk mixing](https://www.tapetownstudio.com/post-punk-mixing): post-punk, noise rock, and garage rock mixing
+- [Shoegaze mixing](https://www.tapetownstudio.com/shoegaze-mixing): shoegaze, dream pop, and slowcore mixing
+- [Indie rock mixing](https://www.tapetownstudio.com/indie-rock-mixing): guitar-driven indie rock and alternative mixing
+- [Folk, country, and Americana mixing](https://www.tapetownstudio.com/folk-country-mixing): indie folk, Americana, alt-country, and indie pop mixing
+- [Live recording and live album mixing](https://www.tapetownstudio.com/live-recording-mixing): concert multitracks, festival sets, and live albums
+- [Gustav Scheel](https://www.tapetownstudio.com/gustav-scheel): mixing and mastering engineer at Tapetown Studio (https://www.gustavscheel.com/)
+- [Rasmus Bredvig](https://www.tapetownstudio.com/rasmus-bredvig): producer and mixing engineer at Tapetown Studio (ORCID: https://orcid.org/0009-0009-3449-3097)
+- [Contact](https://www.tapetownstudio.com/contact): send a rough mix for an individual quote in DKK, EUR, or USD
+
+## Free Tools & Directories from Tapetown Studio
+
+- [Pre-Flight](https://prep.tapetownstudio.com/): browser-local WAV and AIFF multitrack and stereo master pre-flight checker
+- [Mix Notes to Markers](https://markers.tapetownstudio.com/): convert plain-text mix revision notes into DAW marker files (.mid, REAPER CSV, Audacity, Pro Tools)
+- [Release Credits](https://credits.tapetownstudio.com/): release credits validator, formatter, and Schema.org MusicAlbum JSON-LD generator
+- [Phase Lab](https://phase.tapetownstudio.com/): browser-local multi-mic WAV phase alignment (GCC-PHAT) and 2D mic-bleed / comb-filter workbench
+- [Vinyl & Cassette Planner](https://vinylplanner.tapetownstudio.com/): vinyl and cassette side-length sequencer, inner-groove speed visualizer, WAV cutting check, and cue sheet exporter
+- [Recall Sheet](https://recall.tapetownstudio.com/): open .recall.json analog outboard recall builder, revision diff engine, and printable 19-inch rack SVG/PDF sheets
+- [Room Acoustics](https://acoustics.tapetownstudio.com/): rectangular room modes, Bolt/Bonello checks, SBIR boundary nulls, first-reflection coordinates, and Miki (1990) porous absorber curves
+- [Tempo & Delay](https://tempo.tapetownstudio.com/): tempo, delay milliseconds, pre-delay, LFO rate, and tape speed calculator
+- [Archive & Specs](https://archive.tapetownstudio.com/): studio archival checklists, BWF/ISRC specs, and delivery references
+- [A/B Match](https://ab.tapetownstudio.com/): ITU-R BS.1770-4 loudness-matched browser A/B reference player with auto-offset alignment and Blind Mode
+- [Null & Delta Lab](https://null.tapetownstudio.com/): browser-local sample-accurate null test, difference waveform, and loudness/phase diagnostic lab
+- [Patchbay Craft](https://patchbay.tapetownstudio.com/): studio patchbay layout planner, normalization diagrammer, and printable designation strip generator
+- [Streaming Normalization](https://loudness.tapetownstudio.com/): streaming loudness normalization previewer and headroom/true-peak reference
+- [IR Studio](https://ir.tapetownstudio.com/): browser-local impulse response inspection, trimming, and convolution auditioning
+- [Split Sheet Builder](https://splits.tapetownstudio.com/): browser-local songwriting, publishing, and master-recording split sheet builder and printable PDF generator
+- [MCP Server](https://mcp.tapetownstudio.com/): strictly read-only Model Context Protocol server for indie labels, Tapetown Sessions, pressing plants, and engineer prep
+- [Tapetown Sessions](https://sessions.tapetownstudio.com/): archive of live sessions recorded, mixed, or filmed by Tapetown Studio in one take since 2016
+- [Indie Labels](https://indielabels.tapetownstudio.com/): free directory of independent record labels sorted by genre and country
+- [Vinyl Pressing](https://vinylpressing.tapetownstudio.com/): free directory of vinyl pressing plants and published prices
+- [Cassette Duplication](https://cassetteduplication.tapetownstudio.com/): free directory of cassette duplication companies and published prices
+- [Music Blogs](https://musicblogs.tapetownstudio.com/): free directory of independent music blogs and publications

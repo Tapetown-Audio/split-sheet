@@ -1,0 +1,12 @@
+{
+  "name": "split-sheet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-account, browser-local songwriting, publishing, and master-recording split-sheet builder and printable PDF generator (@tapetown-audio/split-sheet) by Tapetown Studio.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test packages/core/test/split-sheet.test.js",
+    "build": "node site/build.mjs",
+    "dev": "node site/build.mjs && python3 -m http.server 8794 --directory site/public"
+  }
+}

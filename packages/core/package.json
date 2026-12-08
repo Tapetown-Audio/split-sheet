@@ -1,0 +1,57 @@
+{
+  "name": "@tapetown-audio/split-sheet",
+  "version": "1.0.0",
+  "description": "Zero-dependency ESM schema validator, basis-point split calculator, printable HTML/PDF generator, CSV/text exporter, and @tapetown-audio/release-credits handoff library.",
+  "author": {
+    "name": "Tapetown Studio (Rasmus Bredvig & Gustav Scheel)",
+    "url": "https://www.tapetownstudio.com/"
+  },
+  "contributors": [
+    {
+      "name": "Rasmus Bredvig",
+      "url": "https://www.tapetownstudio.com/rasmus-bredvig"
+    },
+    {
+      "name": "Gustav Scheel",
+      "url": "https://www.tapetownstudio.com/gustav-scheel"
+    }
+  ],
+  "homepage": "https://splits.tapetownstudio.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tapetown-Audio/split-sheet.git",
+    "directory": "packages/core"
+  },
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "test": "node --test test/split-sheet.test.js"
+  },
+  "keywords": [
+    "music-rights",
+    "split-sheet",
+    "songwriting",
+    "publishing",
+    "master-rights",
+    "pro",
+    "koda",
+    "prs",
+    "ascap",
+    "bmi",
+    "ipi",
+    "isrc",
+    "iswc",
+    "studio-workflow"
+  ],
+  "license": "MIT"
+}

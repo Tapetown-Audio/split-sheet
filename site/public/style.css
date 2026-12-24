@@ -906,3 +906,8 @@ code {
     grid-template-columns: 1fr 1fr !important;
   }
 }
+
+/* Phones: no sideways page scroll */
+@media screen and (max-width: 640px) {
+  .sheet-table { display: block; overflow-x: auto; }
+}

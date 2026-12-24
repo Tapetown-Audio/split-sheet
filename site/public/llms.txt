@@ -12,11 +12,10 @@ Made by Tapetown Studio (https://www.tapetownstudio.com/), an independent mixing
 - PRO and IPI/CAE fields: Supports KODA, STIM, TONO, PRS, ASCAP, BMI, GEMA, SOCAN, APRA AMCOS, SACEM, and Other / None, with non-blocking 9 to 11 digit IPI/CAE format hints, ISRC/ISWC fields, and a separate Producer Points / Fee addendum kept outside composition equity.
 - Printable Studio Agreement PDF: Renders an ink-friendly, A4/US-Letter black-and-white document with signature lines, printed legal name lines, date lines, PRO/IPI table, separate Composition and Master tables, and an explicit Informational Template / Not Legal Advice notice.
 - Direct Release Credits handoff: Exports JSON directly compatible with `@tapetown-audio/release-credits` (https://credits.tapetownstudio.com/) so bands never type song titles, ISRCs, performers, producers, or studio details twice.
-- Open exports: `.splits.json` v1 save/load, RFC-4180 `.csv` to copy from when registering songs, and for accounting, and plain-text `SESSION_SPLITS.txt` archive summary.
+- Open exports: `.splits.json` v1 save/load, RFC-4180 `.csv` to copy from when registering songs or for accounting, and plain-text `SESSION_SPLITS.txt` archive summary.
 - Open-source library: Zero-dependency ESM package `@tapetown-audio/split-sheet` under MIT license at https://github.com/Tapetown-Audio/split-sheet
 - Privacy: Runs 100% locally in your browser. Legal names, emails, and IPI numbers never leave your device.
-
-- Two pools of 100% (writer and publisher) is the US way of counting. Koda in Denmark uses one pool, with at most 33.33% to publishers: https://koda.dk/music-publishers/works/share-allocations-for-works
+- Two pools of 100% (writer and publisher) is the US way of counting. Koda in Denmark uses one pool, with at most 33.33% of the Koda share to publishers (page in Danish): https://koda.dk/viden-og-hjaelp/musikforlag-i-koda/vaerker-og-musikforlag/forlagsandele-paa-vaerker
 
 ## Pages and Reference
 

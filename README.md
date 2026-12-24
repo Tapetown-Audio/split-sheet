@@ -1,5 +1,7 @@
 # Split Sheet Builder (`@tapetown-audio/split-sheet`)
 
+A split sheet records who wrote a song and who owns the recording, in percentages that everyone signs. Use it at [splits.tapetownstudio.com](https://splits.tapetownstudio.com/).
+
 Zero-account, browser-local songwriting, publishing, and master-recording split-sheet builder and printable PDF generator for independent bands leaving a studio session.
 
 Live tool: https://splits.tapetownstudio.com/
@@ -17,7 +19,7 @@ Built at [Tapetown Studio](https://www.tapetownstudio.com/) (Rasmus Bredvig, pro
 - **PRO & IPI/CAE Support**: Built-in list for KODA, STIM, TONO, PRS, ASCAP, BMI, GEMA, SOCAN, APRA AMCOS, SACEM, and Other / None, plus non-blocking 9 to 11 digit IPI/CAE, ISRC, and ISWC format hints.
 - **Producer Points Addendum**: Keeps producer royalty points and studio fees separate from songwriting equity.
 - **Direct Release Credits Handoff**: Exports JSON directly compatible with `@tapetown-audio/release-credits` ([credits.tapetownstudio.com](https://credits.tapetownstudio.com/)).
-- **Exports**: Ink-friendly black-and-white printable PDF (`@media print`), `.splits.json` v1 save/load, RFC-4180 `.csv` for PRO registration, and plain-text `SESSION_SPLITS.txt` archive summary.
+- **Exports**: Ink-friendly black-and-white printable PDF (`@media print`), `.splits.json` v1 save/load, RFC-4180 `.csv` to copy from when registering songs, and plain-text `SESSION_SPLITS.txt` archive summary.
 - **100% Browser-Local**: Zero servers, zero logins, zero stored personal data, zero tracking scripts.
 
 ## Repository Structure
